@@ -1,0 +1,10 @@
+Mods/data/**/*.json
+Mods/data/**/*.jsonl
+Mods/data/screenshots/*.png
+*.obj
+*.log
+__pycache__/
+src/build-tests/
+payload/StarCore.pending.dll
+swaplog.txt
+

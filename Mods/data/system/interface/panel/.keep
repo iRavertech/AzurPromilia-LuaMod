@@ -1,0 +1,1 @@
+Runtime state directory. Shipped empty because plain Lua cannot create directories.
